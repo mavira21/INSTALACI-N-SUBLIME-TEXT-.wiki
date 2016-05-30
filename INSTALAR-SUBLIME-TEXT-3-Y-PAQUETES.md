@@ -29,6 +29,8 @@ Para poder ver los snippets de que disponemos para Bootstrap ir al menú Tools y
 
 ###Cada vez que queramos instalar algo nuevo en sublime text hay que entrar en package control (ctrl+MAY+p) y al escribir "pa" seleccionamos "Package control: install package" y ENTER.  
 
+Instalar también el paquete sftp del mismo modo que los anteriores, reiniciar SB cada vez que instalamos un paquete.  
+
 Recordar que para que emmet funcione hay que seleccionar la opción html en la parte inferior derecha de la pantalla.  
 
 ![](http://grabilla.com/06213-a7a7faa1-8be0-4cd5-8559-1c85e07fa1e5.png)
